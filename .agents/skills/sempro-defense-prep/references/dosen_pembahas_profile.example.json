@@ -1,0 +1,33 @@
+{
+  "_privacy_notice": "FILE INI BERSIFAT LOKAL DAN PRIBADI. Jangan pernah mengunggah nama asli dosen atau catatan pribadi ke repository Git publik. Path 03. Drafts/dosen_pembahas_profile.json sudah otomatis diabaikan oleh .gitignore.",
+  "sempro_date": "",
+  "examiner_panels": [
+    {
+      "role": "Ketua Penguji / Pembahas",
+      "name": "",
+      "unit_or_prodi": "",
+      "profile_page_url": "",
+      "photo_source_url": "",
+      "photo_path": "",
+      "photo_data_uri": "",
+      "photo_url": "",
+      "academic_background_public": {
+        "education_or_field": "",
+        "research_focus": [],
+        "preferred_methods": [],
+        "key_publications_or_regulations": [],
+        "sources": []
+      },
+      "questioning_archetypes": ["metodologis"],
+      "style_notes_from_student": "",
+      "argument_framing_tips": [
+        "Contoh: Buka jawaban dari alur data dan alasan pemilihan metode sebelum masuk ke rincian teknis."
+      ],
+      "watch_outs": [
+        "Contoh: Hindari klaim dampak kausal jika desain masih deskriptif atau asosiatif."
+      ],
+      "likely_probe_angles": []
+    }
+  ],
+  "_photo_note": "Jangan hanya menaruh photo_url eksternal (rawan gagal saat offline / hotlink / token ?itok= Drupal). Isi profile_page_url (laman resmi kampus) atau photo_path lokal, lalu jalankan `python scripts/fetch_dosen_photos.py --profile \"03. Drafts/dosen_pembahas_profile.json\"` agar ter-embed sebagai base64 photo_data_uri."
+}

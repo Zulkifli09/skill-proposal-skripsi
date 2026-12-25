@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Kit backups & user working outputs
+.kit_backup_*/
+.kit_output_manifest.json
+.research/
+01. Literature/*.pdf
+03. Drafts/
+04. Output DOCX/
+05. Voice Reference/sample_prose.md
+06. Output PPTX/
